@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#4ec0ca">
+  <title>Flappy Bird — Reverse Engineered</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="stage">
+    <div class="game-frame" id="gameFrame">
+      <canvas id="game" width="288" height="512" role="img" aria-label="Flappy Bird game. Tap, click, or press Space to flap."></canvas>
+      <div class="hud">
+        <button class="icon-btn" id="pauseBtn" type="button" aria-label="Pause game" title="Pause (P)">II</button>
+        <button class="icon-btn" id="muteBtn" type="button" aria-label="Mute sound" title="Sound (M)">♪</button>
+      </div>
+    </div>
+    <p class="hint"><kbd>SPACE</kbd> / <kbd>5</kbd> / click to flap <span>·</span> <kbd>A</kbd> / <kbd>0</kbd> cheat <span>·</span> <kbd>P</kbd> / <kbd>9</kbd> pause <span>·</span> <kbd>M</kbd> / <kbd>8</kbd> sound</p>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>

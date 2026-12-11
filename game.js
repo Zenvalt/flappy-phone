@@ -1054,7 +1054,7 @@
     });
 
     if (KEYPAD) {
-      drawText("0 = CHEAT", W - 12, GROUND_Y - 32, 2, "rgba(255,255,255,0.9)", "right", {
+      drawText("0 : CHEAT", W - 12, GROUND_Y - 32, 2, "rgba(255,255,255,0.9)", "right", {
         outline: "rgba(84,56,71,0.7)",
         outlineWidth: 1,
       });
